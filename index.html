@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Window Size Viewer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="viewer">
+        <h1>Window Size</h1>
+        <p class="hint">Resize your browser window to see the numbers change.</p>
+
+        <!-- the size display (filled in by script.js) -->
+        <div class="size-display" aria-live="polite">
+            <div class="size-box">
+                <span class="label">Width</span>
+                <span class="value" id="width">0</span>
+                <span class="unit" id="width-unit">px</span>
+            </div>
+
+            <span class="times">&times;</span>
+
+            <div class="size-box">
+                <span class="label">Height</span>
+                <span class="value" id="height">0</span>
+                <span class="unit" id="height-unit">px</span>
+            </div>
+        </div>
+
+        <!-- bonus: unit switcher -->
+        <div class="unit-buttons" role="group" aria-label="Choose a unit">
+            <button type="button" data-unit="px" class="active">px</button>
+            <button type="button" data-unit="em">em</button>
+            <button type="button" data-unit="rem">rem</button>
+            <button type="button" data-unit="%">%</button>
+        </div>
+
+        <p class="note" id="unit-note">Pixels: the raw size of the window's viewport.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
